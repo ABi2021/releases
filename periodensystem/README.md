@@ -14,6 +14,12 @@ Nachschlagen. Deutsch und Englisch.
   Elektronenkonfiguration, Elektronegativität, Aggregatzustand, Schmelz- und Siedepunkt,
   Dichte, Entdeckung, Herkunft des Namens, praktische Verwendung mit Quellen
 
+## Valenzelektronen
+Das Schalenmodell hebt die Valenzelektronen auf jeder von ihnen besetzten Schale (n = Periode) hervor:
+
+- Formal (z. B. für die Koordinationschemie): Hauptgruppen ns + np, d-Block ns + (n−1)d (entspricht der Gruppennummer, z. B. Palladium 10), f-Block zusätzlich (n−2)f.
+- Chemisch (wie in der Schulchemie): nur die Elektronen, die typischerweise an Bindungen beteiligt sind. Dies weicht von der formalen Zählweise für die Gruppe 12 (2), die Lanthaniden (3) und die Actiniden (typische Oxidationsstufe, z. B. U 6, Pu 4) ab.
+
 ## Herunterladen und installieren
 
 1. Unter [Releases](https://github.com/ABi2021/releases/releases) die neueste
