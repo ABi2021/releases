@@ -5,9 +5,12 @@
 Android-App mit dem Periodensystem der Elemente in Standarddarstellung, für Studium und
 Nachschlagen. Deutsch und Englisch.
 
+*English version: [README.en.md](README.en.md)*
+
 - Periodensystem mit Lanthanoiden und Actinoiden, Hoch- und Querformat, Zoom
 - Farbige Kategorien mit Erklärung, Kennzeichnung radioaktiver (☢) und künstlicher (⚗) Elemente
-- Details je Element: Nuklidsymbol, Schalenmodell mit Valenzelektronen, Atommasse,
+- Details je Element: Nuklidsymbol, Schalenmodell mit Valenzelektronen (formale oder
+  chemische Zählweise umschaltbar), Atommasse,
   Elektronenkonfiguration, Elektronegativität, Aggregatzustand, Schmelz- und Siedepunkt,
   Dichte, Entdeckung, Herkunft des Namens, praktische Verwendung mit Quellen
 
@@ -43,7 +46,7 @@ Siehe [CHANGELOG.md](CHANGELOG.md).
   (überwiegend aus Wikipedia), lizenziert unter
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Für die App wurden sie
   angepasst und ergänzt (deutsche Namen, Massenzahlen der Nuklidsymbole, Kategorien,
-  Entdeckung, Schalenbesetzung, Texte zu Verwendung und Namensherkunft). Die angepasste
+  Entdeckung, Schalenbesetzung, Valenzelektronen, Texte zu Verwendung und Namensherkunft). Die angepasste
   Fassung steht ebenfalls unter CC BY-SA 3.0, siehe [data/LICENSE.md](data/LICENSE.md).
 - Die Texte zu praktischer Verwendung und Namensherkunft sind eigene Zusammenfassungen nach
   den Elementseiten der [Royal Society of Chemistry](https://periodic-table.rsc.org/) und der

@@ -18,6 +18,9 @@
   "shells": [
    1
   ],
+  "valence": [
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "gas",
@@ -34,7 +37,10 @@
   "etymologyEn": "Greek hydor (water) + genes (forming): “water former”, because burning it produces water.",
   "rscUrl": "https://periodic-table.rsc.org/element/1/hydrogen",
   "wikiDe": "https://de.wikipedia.org/wiki/Wasserstoff",
-  "wikiEn": "https://en.wikipedia.org/wiki/Hydrogen"
+  "wikiEn": "https://en.wikipedia.org/wiki/Hydrogen",
+  "valenceChem": [
+   1
+  ]
  },
  {
   "z": 2,
@@ -55,6 +61,9 @@
   "shells": [
    2
   ],
+  "valence": [
+   2
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "gas",
@@ -71,7 +80,10 @@
   "etymologyEn": "Greek helios (sun): helium was first detected in 1868 as a spectral line in sunlight, before it was found on Earth.",
   "rscUrl": "https://periodic-table.rsc.org/element/2/helium",
   "wikiDe": "https://de.wikipedia.org/wiki/Helium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Helium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Helium",
+  "valenceChem": [
+   2
+  ]
  },
  {
   "z": 3,
@@ -93,6 +105,10 @@
    2,
    1
   ],
+  "valence": [
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.98,
   "phase": "solid",
@@ -109,7 +125,11 @@
   "etymologyEn": "Greek lithos (stone): it was discovered in a mineral, whereas sodium and potassium were known from plant ash.",
   "rscUrl": "https://periodic-table.rsc.org/element/3/lithium",
   "wikiDe": "https://de.wikipedia.org/wiki/Lithium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Lithium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Lithium",
+  "valenceChem": [
+   0,
+   1
+  ]
  },
  {
   "z": 4,
@@ -131,6 +151,10 @@
    2,
    2
   ],
+  "valence": [
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.57,
   "phase": "solid",
@@ -147,7 +171,11 @@
   "etymologyEn": "After the mineral beryl (Greek beryllos), in which it occurs; the word probably comes from India.",
   "rscUrl": "https://periodic-table.rsc.org/element/4/beryllium",
   "wikiDe": "https://de.wikipedia.org/wiki/Beryllium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Beryllium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Beryllium",
+  "valenceChem": [
+   0,
+   2
+  ]
  },
  {
   "z": 5,
@@ -169,6 +197,10 @@
    2,
    3
   ],
+  "valence": [
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": 2.04,
   "phase": "solid",
@@ -185,7 +217,11 @@
   "etymologyEn": "After borax, Arabic buraq, probably of Persian origin.",
   "rscUrl": "https://periodic-table.rsc.org/element/5/boron",
   "wikiDe": "https://de.wikipedia.org/wiki/Bor",
-  "wikiEn": "https://en.wikipedia.org/wiki/Boron"
+  "wikiEn": "https://en.wikipedia.org/wiki/Boron",
+  "valenceChem": [
+   0,
+   3
+  ]
  },
  {
   "z": 6,
@@ -207,6 +243,10 @@
    2,
    4
   ],
+  "valence": [
+   0,
+   4
+  ],
   "configPredicted": false,
   "electronegativity": 2.55,
   "phase": "solid",
@@ -223,7 +263,11 @@
   "etymologyEn": "Latin carbo (charcoal).",
   "rscUrl": "https://periodic-table.rsc.org/element/6/carbon",
   "wikiDe": "https://de.wikipedia.org/wiki/Kohlenstoff",
-  "wikiEn": "https://en.wikipedia.org/wiki/Carbon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Carbon",
+  "valenceChem": [
+   0,
+   4
+  ]
  },
  {
   "z": 7,
@@ -245,6 +289,10 @@
    2,
    5
   ],
+  "valence": [
+   0,
+   5
+  ],
   "configPredicted": false,
   "electronegativity": 3.04,
   "phase": "gas",
@@ -261,7 +309,11 @@
   "etymologyEn": "Greek nitron (saltpetre, nitre) + genes: “nitre former”.",
   "rscUrl": "https://periodic-table.rsc.org/element/7/nitrogen",
   "wikiDe": "https://de.wikipedia.org/wiki/Stickstoff",
-  "wikiEn": "https://en.wikipedia.org/wiki/Nitrogen"
+  "wikiEn": "https://en.wikipedia.org/wiki/Nitrogen",
+  "valenceChem": [
+   0,
+   5
+  ]
  },
  {
   "z": 8,
@@ -283,6 +335,10 @@
    2,
    6
   ],
+  "valence": [
+   0,
+   6
+  ],
   "configPredicted": false,
   "electronegativity": 3.44,
   "phase": "gas",
@@ -299,7 +355,11 @@
   "etymologyEn": "Greek oxys (sharp, acid) + genes: “acid former”, because Lavoisier believed all acids contained oxygen.",
   "rscUrl": "https://periodic-table.rsc.org/element/8/oxygen",
   "wikiDe": "https://de.wikipedia.org/wiki/Sauerstoff",
-  "wikiEn": "https://en.wikipedia.org/wiki/Oxygen"
+  "wikiEn": "https://en.wikipedia.org/wiki/Oxygen",
+  "valenceChem": [
+   0,
+   6
+  ]
  },
  {
   "z": 9,
@@ -321,6 +381,10 @@
    2,
    7
   ],
+  "valence": [
+   0,
+   7
+  ],
   "configPredicted": false,
   "electronegativity": 3.98,
   "phase": "gas",
@@ -337,7 +401,11 @@
   "etymologyEn": "Latin fluor (a flowing), after the mineral fluorspar, used as a flux in smelting.",
   "rscUrl": "https://periodic-table.rsc.org/element/9/fluorine",
   "wikiDe": "https://de.wikipedia.org/wiki/Fluor",
-  "wikiEn": "https://en.wikipedia.org/wiki/Fluorine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Fluorine",
+  "valenceChem": [
+   0,
+   7
+  ]
  },
  {
   "z": 10,
@@ -359,6 +427,10 @@
    2,
    8
   ],
+  "valence": [
+   0,
+   8
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "gas",
@@ -375,7 +447,11 @@
   "etymologyEn": "Greek neos (new): the “new” gas, found in liquefied air in 1898.",
   "rscUrl": "https://periodic-table.rsc.org/element/10/neon",
   "wikiDe": "https://de.wikipedia.org/wiki/Neon",
-  "wikiEn": "https://en.wikipedia.org/wiki/Neon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Neon",
+  "valenceChem": [
+   0,
+   8
+  ]
  },
  {
   "z": 11,
@@ -398,6 +474,11 @@
    8,
    1
   ],
+  "valence": [
+   0,
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.93,
   "phase": "solid",
@@ -414,7 +495,12 @@
   "etymologyEn": "English sodium comes from soda; the symbol Na from Latin natrium, after natron (Arabic natrun, Egyptian netjeri).",
   "rscUrl": "https://periodic-table.rsc.org/element/11/sodium",
   "wikiDe": "https://de.wikipedia.org/wiki/Natrium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Sodium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Sodium",
+  "valenceChem": [
+   0,
+   0,
+   1
+  ]
  },
  {
   "z": 12,
@@ -437,6 +523,11 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.31,
   "phase": "solid",
@@ -453,7 +544,12 @@
   "etymologyEn": "After the district of Magnesia in Thessaly (Greece), where magnesium minerals were found.",
   "rscUrl": "https://periodic-table.rsc.org/element/12/magnesium",
   "wikiDe": "https://de.wikipedia.org/wiki/Magnesium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Magnesium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Magnesium",
+  "valenceChem": [
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 13,
@@ -476,6 +572,11 @@
    8,
    3
   ],
+  "valence": [
+   0,
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": 1.61,
   "phase": "solid",
@@ -492,7 +593,12 @@
   "etymologyEn": "Latin alumen (alum), an aluminium salt known since antiquity.",
   "rscUrl": "https://periodic-table.rsc.org/element/13/aluminium",
   "wikiDe": "https://de.wikipedia.org/wiki/Aluminium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Aluminium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Aluminium",
+  "valenceChem": [
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 14,
@@ -515,6 +621,11 @@
    8,
    4
   ],
+  "valence": [
+   0,
+   0,
+   4
+  ],
   "configPredicted": false,
   "electronegativity": 1.9,
   "phase": "solid",
@@ -531,7 +642,12 @@
   "etymologyEn": "Latin silex (flint), which consists mainly of silicon dioxide.",
   "rscUrl": "https://periodic-table.rsc.org/element/14/silicon",
   "wikiDe": "https://de.wikipedia.org/wiki/Silicium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Silicon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Silicon",
+  "valenceChem": [
+   0,
+   0,
+   4
+  ]
  },
  {
   "z": 15,
@@ -554,6 +670,11 @@
    8,
    5
   ],
+  "valence": [
+   0,
+   0,
+   5
+  ],
   "configPredicted": false,
   "electronegativity": 2.19,
   "phase": "solid",
@@ -570,7 +691,12 @@
   "etymologyEn": "Greek phos (light) + phoros (bearing): “light bearer”, because white phosphorus glows in air in the dark.",
   "rscUrl": "https://periodic-table.rsc.org/element/15/phosphorus",
   "wikiDe": "https://de.wikipedia.org/wiki/Phosphor",
-  "wikiEn": "https://en.wikipedia.org/wiki/Phosphorus"
+  "wikiEn": "https://en.wikipedia.org/wiki/Phosphorus",
+  "valenceChem": [
+   0,
+   0,
+   5
+  ]
  },
  {
   "z": 16,
@@ -593,6 +719,11 @@
    8,
    6
   ],
+  "valence": [
+   0,
+   0,
+   6
+  ],
   "configPredicted": false,
   "electronegativity": 2.58,
   "phase": "solid",
@@ -609,7 +740,12 @@
   "etymologyEn": "Latin sulpur/sulfur, probably from an Indo-European root meaning “to burn”.",
   "rscUrl": "https://periodic-table.rsc.org/element/16/sulfur",
   "wikiDe": "https://de.wikipedia.org/wiki/Schwefel",
-  "wikiEn": "https://en.wikipedia.org/wiki/Sulfur"
+  "wikiEn": "https://en.wikipedia.org/wiki/Sulfur",
+  "valenceChem": [
+   0,
+   0,
+   6
+  ]
  },
  {
   "z": 17,
@@ -632,6 +768,11 @@
    8,
    7
   ],
+  "valence": [
+   0,
+   0,
+   7
+  ],
   "configPredicted": false,
   "electronegativity": 3.16,
   "phase": "gas",
@@ -648,7 +789,12 @@
   "etymologyEn": "Greek chloros (pale green), after the colour of the gas.",
   "rscUrl": "https://periodic-table.rsc.org/element/17/chlorine",
   "wikiDe": "https://de.wikipedia.org/wiki/Chlor",
-  "wikiEn": "https://en.wikipedia.org/wiki/Chlorine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Chlorine",
+  "valenceChem": [
+   0,
+   0,
+   7
+  ]
  },
  {
   "z": 18,
@@ -671,6 +817,11 @@
    8,
    8
   ],
+  "valence": [
+   0,
+   0,
+   8
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "gas",
@@ -687,7 +838,12 @@
   "etymologyEn": "Greek argos (inactive, lazy), because the gas forms practically no compounds.",
   "rscUrl": "https://periodic-table.rsc.org/element/18/argon",
   "wikiDe": "https://de.wikipedia.org/wiki/Argon",
-  "wikiEn": "https://en.wikipedia.org/wiki/Argon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Argon",
+  "valenceChem": [
+   0,
+   0,
+   8
+  ]
  },
  {
   "z": 19,
@@ -711,6 +867,12 @@
    8,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.82,
   "phase": "solid",
@@ -727,7 +889,13 @@
   "etymologyEn": "English potassium comes from potash (pot ash); the symbol K from Latin kalium, after Arabic al-qali (plant ash).",
   "rscUrl": "https://periodic-table.rsc.org/element/19/potassium",
   "wikiDe": "https://de.wikipedia.org/wiki/Kalium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Potassium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Potassium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1
+  ]
  },
  {
   "z": 20,
@@ -751,6 +919,12 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1,
   "phase": "solid",
@@ -767,7 +941,13 @@
   "etymologyEn": "Latin calx (lime); quicklime (calcium oxide) was already known to the Romans.",
   "rscUrl": "https://periodic-table.rsc.org/element/20/calcium",
   "wikiDe": "https://de.wikipedia.org/wiki/Calcium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Calcium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Calcium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 21,
@@ -791,6 +971,12 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.36,
   "phase": "solid",
@@ -807,7 +993,13 @@
   "etymologyEn": "Latin Scandia (Scandinavia), home of its discoverer Lars Fredrik Nilson.",
   "rscUrl": "https://periodic-table.rsc.org/element/21/scandium",
   "wikiDe": "https://de.wikipedia.org/wiki/Scandium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Scandium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Scandium",
+  "valenceChem": [
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 22,
@@ -831,6 +1023,12 @@
    10,
    2
   ],
+  "valence": [
+   0,
+   0,
+   2,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.54,
   "phase": "solid",
@@ -847,7 +1045,13 @@
   "etymologyEn": "After the Titans, the children of Gaia in Greek mythology.",
   "rscUrl": "https://periodic-table.rsc.org/element/22/titanium",
   "wikiDe": "https://de.wikipedia.org/wiki/Titan",
-  "wikiEn": "https://en.wikipedia.org/wiki/Titanium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Titanium",
+  "valenceChem": [
+   0,
+   0,
+   2,
+   2
+  ]
  },
  {
   "z": 23,
@@ -871,6 +1075,12 @@
    11,
    2
   ],
+  "valence": [
+   0,
+   0,
+   3,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.63,
   "phase": "solid",
@@ -887,7 +1097,13 @@
   "etymologyEn": "After Vanadís, a name of the Norse goddess Freyja, because of its beautiful multicoloured compounds.",
   "rscUrl": "https://periodic-table.rsc.org/element/23/vanadium",
   "wikiDe": "https://de.wikipedia.org/wiki/Vanadium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Vanadium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Vanadium",
+  "valenceChem": [
+   0,
+   0,
+   3,
+   2
+  ]
  },
  {
   "z": 24,
@@ -911,6 +1127,12 @@
    13,
    1
   ],
+  "valence": [
+   0,
+   0,
+   5,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 1.66,
   "phase": "solid",
@@ -927,7 +1149,13 @@
   "etymologyEn": "Greek chroma (colour), because of its multicoloured compounds.",
   "rscUrl": "https://periodic-table.rsc.org/element/24/chromium",
   "wikiDe": "https://de.wikipedia.org/wiki/Chrom",
-  "wikiEn": "https://en.wikipedia.org/wiki/Chromium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Chromium",
+  "valenceChem": [
+   0,
+   0,
+   5,
+   1
+  ]
  },
  {
   "z": 25,
@@ -951,6 +1179,12 @@
    13,
    2
   ],
+  "valence": [
+   0,
+   0,
+   5,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.55,
   "phase": "solid",
@@ -967,7 +1201,13 @@
   "etymologyEn": "Like magnesium, from the region of Magnesia; via Italian manganese, arising from confusion with magnesia minerals.",
   "rscUrl": "https://periodic-table.rsc.org/element/25/manganese",
   "wikiDe": "https://de.wikipedia.org/wiki/Mangan",
-  "wikiEn": "https://en.wikipedia.org/wiki/Manganese"
+  "wikiEn": "https://en.wikipedia.org/wiki/Manganese",
+  "valenceChem": [
+   0,
+   0,
+   5,
+   2
+  ]
  },
  {
   "z": 26,
@@ -991,6 +1231,12 @@
    14,
    2
   ],
+  "valence": [
+   0,
+   0,
+   6,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.83,
   "phase": "solid",
@@ -1007,7 +1253,13 @@
   "etymologyEn": "Old English isern, from Germanic isarna (“holy” or “strong” metal). The symbol Fe is from Latin ferrum.",
   "rscUrl": "https://periodic-table.rsc.org/element/26/iron",
   "wikiDe": "https://de.wikipedia.org/wiki/Eisen",
-  "wikiEn": "https://en.wikipedia.org/wiki/Iron"
+  "wikiEn": "https://en.wikipedia.org/wiki/Iron",
+  "valenceChem": [
+   0,
+   0,
+   6,
+   2
+  ]
  },
  {
   "z": 27,
@@ -1031,6 +1283,12 @@
    15,
    2
   ],
+  "valence": [
+   0,
+   0,
+   7,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.88,
   "phase": "solid",
@@ -1047,7 +1305,13 @@
   "etymologyEn": "From German Kobold (goblin): miners thought the ore was bewitched, because it yielded no useful metal and gave off toxic arsenic fumes.",
   "rscUrl": "https://periodic-table.rsc.org/element/27/cobalt",
   "wikiDe": "https://de.wikipedia.org/wiki/Cobalt",
-  "wikiEn": "https://en.wikipedia.org/wiki/Cobalt"
+  "wikiEn": "https://en.wikipedia.org/wiki/Cobalt",
+  "valenceChem": [
+   0,
+   0,
+   7,
+   2
+  ]
  },
  {
   "z": 28,
@@ -1071,6 +1335,12 @@
    16,
    2
   ],
+  "valence": [
+   0,
+   0,
+   8,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.91,
   "phase": "solid",
@@ -1087,7 +1357,13 @@
   "etymologyEn": "From German Kupfernickel: the ore looked like copper ore but yielded no copper; Nickel was a name for a mischievous mountain sprite.",
   "rscUrl": "https://periodic-table.rsc.org/element/28/nickel",
   "wikiDe": "https://de.wikipedia.org/wiki/Nickel",
-  "wikiEn": "https://en.wikipedia.org/wiki/Nickel"
+  "wikiEn": "https://en.wikipedia.org/wiki/Nickel",
+  "valenceChem": [
+   0,
+   0,
+   8,
+   2
+  ]
  },
  {
   "z": 29,
@@ -1111,6 +1387,12 @@
    18,
    1
   ],
+  "valence": [
+   0,
+   0,
+   10,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 1.9,
   "phase": "solid",
@@ -1127,7 +1409,13 @@
   "etymologyEn": "Latin cuprum, from aes cyprium (“metal of Cyprus”), the main source of copper in antiquity.",
   "rscUrl": "https://periodic-table.rsc.org/element/29/copper",
   "wikiDe": "https://de.wikipedia.org/wiki/Kupfer",
-  "wikiEn": "https://en.wikipedia.org/wiki/Copper"
+  "wikiEn": "https://en.wikipedia.org/wiki/Copper",
+  "valenceChem": [
+   0,
+   0,
+   10,
+   1
+  ]
  },
  {
   "z": 30,
@@ -1151,6 +1439,12 @@
    18,
    2
   ],
+  "valence": [
+   0,
+   0,
+   10,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.65,
   "phase": "solid",
@@ -1167,7 +1461,13 @@
   "etymologyEn": "From German Zink, related to Zinken (prong, point), probably after its jagged crystals.",
   "rscUrl": "https://periodic-table.rsc.org/element/30/zinc",
   "wikiDe": "https://de.wikipedia.org/wiki/Zink",
-  "wikiEn": "https://en.wikipedia.org/wiki/Zinc"
+  "wikiEn": "https://en.wikipedia.org/wiki/Zinc",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 31,
@@ -1191,6 +1491,12 @@
    18,
    3
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": 1.81,
   "phase": "solid",
@@ -1207,7 +1513,13 @@
   "etymologyEn": "Latin Gallia (France), homeland of its discoverer Lecoq de Boisbaudran. Latin gallus (rooster) matches his name Lecoq, a suspected pun.",
   "rscUrl": "https://periodic-table.rsc.org/element/31/gallium",
   "wikiDe": "https://de.wikipedia.org/wiki/Gallium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Gallium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Gallium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 32,
@@ -1231,6 +1543,12 @@
    18,
    4
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   4
+  ],
   "configPredicted": false,
   "electronegativity": 2.01,
   "phase": "solid",
@@ -1247,7 +1565,13 @@
   "etymologyEn": "Latin Germania (Germany), named by its discoverer Clemens Winkler after his homeland.",
   "rscUrl": "https://periodic-table.rsc.org/element/32/germanium",
   "wikiDe": "https://de.wikipedia.org/wiki/Germanium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Germanium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Germanium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   4
+  ]
  },
  {
   "z": 33,
@@ -1271,6 +1595,12 @@
    18,
    5
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   5
+  ],
   "configPredicted": false,
   "electronegativity": 2.18,
   "phase": "solid",
@@ -1287,7 +1617,13 @@
   "etymologyEn": "Greek arsenikon, from Persian zarnik (yellow orpiment); popularly linked to Greek arsen (male, potent).",
   "rscUrl": "https://periodic-table.rsc.org/element/33/arsenic",
   "wikiDe": "https://de.wikipedia.org/wiki/Arsen",
-  "wikiEn": "https://en.wikipedia.org/wiki/Arsenic"
+  "wikiEn": "https://en.wikipedia.org/wiki/Arsenic",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   5
+  ]
  },
  {
   "z": 34,
@@ -1311,6 +1647,12 @@
    18,
    6
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   6
+  ],
   "configPredicted": false,
   "electronegativity": 2.55,
   "phase": "solid",
@@ -1327,7 +1669,13 @@
   "etymologyEn": "Greek selene (moon); named as a counterpart to the related element tellurium (earth).",
   "rscUrl": "https://periodic-table.rsc.org/element/34/selenium",
   "wikiDe": "https://de.wikipedia.org/wiki/Selen",
-  "wikiEn": "https://en.wikipedia.org/wiki/Selenium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Selenium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   6
+  ]
  },
  {
   "z": 35,
@@ -1351,6 +1699,12 @@
    18,
    7
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   7
+  ],
   "configPredicted": false,
   "electronegativity": 2.96,
   "phase": "liquid",
@@ -1367,7 +1721,13 @@
   "etymologyEn": "Greek bromos (stench), because of its pungent smell.",
   "rscUrl": "https://periodic-table.rsc.org/element/35/bromine",
   "wikiDe": "https://de.wikipedia.org/wiki/Brom",
-  "wikiEn": "https://en.wikipedia.org/wiki/Bromine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Bromine",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   7
+  ]
  },
  {
   "z": 36,
@@ -1391,6 +1751,12 @@
    18,
    8
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   8
+  ],
   "configPredicted": false,
   "electronegativity": 3,
   "phase": "gas",
@@ -1407,7 +1773,13 @@
   "etymologyEn": "Greek kryptos (hidden), because it is rare, colourless and odourless.",
   "rscUrl": "https://periodic-table.rsc.org/element/36/krypton",
   "wikiDe": "https://de.wikipedia.org/wiki/Krypton",
-  "wikiEn": "https://en.wikipedia.org/wiki/Krypton"
+  "wikiEn": "https://en.wikipedia.org/wiki/Krypton",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   8
+  ]
  },
  {
   "z": 37,
@@ -1432,6 +1804,13 @@
    8,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.82,
   "phase": "solid",
@@ -1448,7 +1827,14 @@
   "etymologyEn": "Latin rubidus (deep red), after the red lines in its spectrum.",
   "rscUrl": "https://periodic-table.rsc.org/element/37/rubidium",
   "wikiDe": "https://de.wikipedia.org/wiki/Rubidium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Rubidium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Rubidium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
  },
  {
   "z": 38,
@@ -1473,6 +1859,13 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 0.95,
   "phase": "solid",
@@ -1489,7 +1882,14 @@
   "etymologyEn": "After the mineral strontianite, named after the Scottish village of Strontian where it was found.",
   "rscUrl": "https://periodic-table.rsc.org/element/38/strontium",
   "wikiDe": "https://de.wikipedia.org/wiki/Strontium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Strontium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Strontium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 39,
@@ -1514,6 +1914,13 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.22,
   "phase": "solid",
@@ -1530,7 +1937,14 @@
   "etymologyEn": "After the Swedish village of Ytterby, whose mine supplied the minerals for four element names (Y, Tb, Er, Yb).",
   "rscUrl": "https://periodic-table.rsc.org/element/39/yttrium",
   "wikiDe": "https://de.wikipedia.org/wiki/Yttrium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Yttrium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Yttrium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 40,
@@ -1555,6 +1969,13 @@
    10,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.33,
   "phase": "solid",
@@ -1571,7 +1992,14 @@
   "etymologyEn": "After the mineral zircon, via Arabic from Persian zargun (gold-coloured).",
   "rscUrl": "https://periodic-table.rsc.org/element/40/zirconium",
   "wikiDe": "https://de.wikipedia.org/wiki/Zirconium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Zirconium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Zirconium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   2,
+   2
+  ]
  },
  {
   "z": 41,
@@ -1596,6 +2024,13 @@
    12,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   4,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 1.6,
   "phase": "solid",
@@ -1612,7 +2047,14 @@
   "etymologyEn": "After Niobe, daughter of Tantalus, because it is chemically very similar to tantalum.",
   "rscUrl": "https://periodic-table.rsc.org/element/41/niobium",
   "wikiDe": "https://de.wikipedia.org/wiki/Niob",
-  "wikiEn": "https://en.wikipedia.org/wiki/Niobium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Niobium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   4,
+   1
+  ]
  },
  {
   "z": 42,
@@ -1637,6 +2079,13 @@
    13,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   5,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.16,
   "phase": "solid",
@@ -1653,7 +2102,14 @@
   "etymologyEn": "Greek molybdos (lead), because its ore molybdenite was confused with the lead ore galena.",
   "rscUrl": "https://periodic-table.rsc.org/element/42/molybdenum",
   "wikiDe": "https://de.wikipedia.org/wiki/Molybdän",
-  "wikiEn": "https://en.wikipedia.org/wiki/Molybdenum"
+  "wikiEn": "https://en.wikipedia.org/wiki/Molybdenum",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   5,
+   1
+  ]
  },
  {
   "z": 43,
@@ -1678,6 +2134,13 @@
    13,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   5,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.9,
   "phase": "solid",
@@ -1694,7 +2157,14 @@
   "etymologyEn": "Greek technetos (artificial): it was the first artificially produced element (1937).",
   "rscUrl": "https://periodic-table.rsc.org/element/43/technetium",
   "wikiDe": "https://de.wikipedia.org/wiki/Technetium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Technetium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Technetium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   5,
+   2
+  ]
  },
  {
   "z": 44,
@@ -1719,6 +2189,13 @@
    15,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   7,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "solid",
@@ -1735,7 +2212,14 @@
   "etymologyEn": "Latin Ruthenia (Russia), named by its discoverer Karl Ernst Claus in honour of Russia, where he worked.",
   "rscUrl": "https://periodic-table.rsc.org/element/44/ruthenium",
   "wikiDe": "https://de.wikipedia.org/wiki/Ruthenium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Ruthenium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Ruthenium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   7,
+   1
+  ]
  },
  {
   "z": 45,
@@ -1760,6 +2244,13 @@
    16,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   8,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.28,
   "phase": "solid",
@@ -1776,7 +2267,14 @@
   "etymologyEn": "Greek rhodon (rose), after the rose-red colour of its salt solutions.",
   "rscUrl": "https://periodic-table.rsc.org/element/45/rhodium",
   "wikiDe": "https://de.wikipedia.org/wiki/Rhodium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Rhodium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Rhodium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   8,
+   1
+  ]
  },
  {
   "z": 46,
@@ -1800,6 +2298,12 @@
    18,
    18
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   10
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "solid",
@@ -1816,7 +2320,13 @@
   "etymologyEn": "After the asteroid Pallas, discovered shortly before (1802), named after the goddess Pallas Athena.",
   "rscUrl": "https://periodic-table.rsc.org/element/46/palladium",
   "wikiDe": "https://de.wikipedia.org/wiki/Palladium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Palladium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Palladium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   10
+  ]
  },
  {
   "z": 47,
@@ -1841,6 +2351,13 @@
    18,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   10,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 1.93,
   "phase": "solid",
@@ -1857,7 +2374,14 @@
   "etymologyEn": "Old English seolfor, from Germanic silubra, origin uncertain. The symbol Ag is from Latin argentum (the shining one).",
   "rscUrl": "https://periodic-table.rsc.org/element/47/silver",
   "wikiDe": "https://de.wikipedia.org/wiki/Silber",
-  "wikiEn": "https://en.wikipedia.org/wiki/Silver"
+  "wikiEn": "https://en.wikipedia.org/wiki/Silver",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   10,
+   1
+  ]
  },
  {
   "z": 48,
@@ -1882,6 +2406,13 @@
    18,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   10,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.69,
   "phase": "solid",
@@ -1898,7 +2429,14 @@
   "etymologyEn": "Latin cadmia (calamine, a zinc ore), in which it was found as an impurity; ultimately after Cadmus of Greek legend.",
   "rscUrl": "https://periodic-table.rsc.org/element/48/cadmium",
   "wikiDe": "https://de.wikipedia.org/wiki/Cadmium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Cadmium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Cadmium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 49,
@@ -1923,6 +2461,13 @@
    18,
    3
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": 1.78,
   "phase": "solid",
@@ -1939,7 +2484,14 @@
   "etymologyEn": "After the indigo-blue line in its spectrum.",
   "rscUrl": "https://periodic-table.rsc.org/element/49/indium",
   "wikiDe": "https://de.wikipedia.org/wiki/Indium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Indium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Indium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 50,
@@ -1964,6 +2516,13 @@
    18,
    4
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
   "configPredicted": false,
   "electronegativity": 1.96,
   "phase": "solid",
@@ -1980,7 +2539,14 @@
   "etymologyEn": "Germanic name of uncertain origin. The symbol Sn is from Latin stannum.",
   "rscUrl": "https://periodic-table.rsc.org/element/50/tin",
   "wikiDe": "https://de.wikipedia.org/wiki/Zinn",
-  "wikiEn": "https://en.wikipedia.org/wiki/Tin"
+  "wikiEn": "https://en.wikipedia.org/wiki/Tin",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   4
+  ]
  },
  {
   "z": 51,
@@ -2005,6 +2571,13 @@
    18,
    5
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
   "configPredicted": false,
   "electronegativity": 2.05,
   "phase": "solid",
@@ -2021,7 +2594,14 @@
   "etymologyEn": "Origin uncertain, perhaps Greek anti + monos (“not alone”, as it is rarely found pure). The symbol Sb is from Latin stibium (stibnite).",
   "rscUrl": "https://periodic-table.rsc.org/element/51/antimony",
   "wikiDe": "https://de.wikipedia.org/wiki/Antimon",
-  "wikiEn": "https://en.wikipedia.org/wiki/Antimony"
+  "wikiEn": "https://en.wikipedia.org/wiki/Antimony",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ]
  },
  {
   "z": 52,
@@ -2046,6 +2626,13 @@
    18,
    6
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
   "configPredicted": false,
   "electronegativity": 2.1,
   "phase": "solid",
@@ -2062,7 +2649,14 @@
   "etymologyEn": "Latin tellus (earth).",
   "rscUrl": "https://periodic-table.rsc.org/element/52/tellurium",
   "wikiDe": "https://de.wikipedia.org/wiki/Tellur",
-  "wikiEn": "https://en.wikipedia.org/wiki/Tellurium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Tellurium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   6
+  ]
  },
  {
   "z": 53,
@@ -2087,6 +2681,13 @@
    18,
    7
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
   "configPredicted": false,
   "electronegativity": 2.66,
   "phase": "solid",
@@ -2103,7 +2704,14 @@
   "etymologyEn": "Greek iodes (violet), after its violet vapour.",
   "rscUrl": "https://periodic-table.rsc.org/element/53/iodine",
   "wikiDe": "https://de.wikipedia.org/wiki/Iod",
-  "wikiEn": "https://en.wikipedia.org/wiki/Iodine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Iodine",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   7
+  ]
  },
  {
   "z": 54,
@@ -2128,6 +2736,13 @@
    18,
    8
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   8
+  ],
   "configPredicted": false,
   "electronegativity": 2.6,
   "phase": "gas",
@@ -2144,7 +2759,14 @@
   "etymologyEn": "Greek xenos (foreign, stranger), because of its rarity.",
   "rscUrl": "https://periodic-table.rsc.org/element/54/xenon",
   "wikiDe": "https://de.wikipedia.org/wiki/Xenon",
-  "wikiEn": "https://en.wikipedia.org/wiki/Xenon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Xenon",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   8
+  ]
  },
  {
   "z": 55,
@@ -2170,6 +2792,14 @@
    8,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.79,
   "phase": "solid",
@@ -2186,7 +2816,15 @@
   "etymologyEn": "Latin caesius (sky blue), after its blue spectral lines. It was the first element discovered by spectroscopy (1860).",
   "rscUrl": "https://periodic-table.rsc.org/element/55/caesium",
   "wikiDe": "https://de.wikipedia.org/wiki/Caesium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Caesium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Caesium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
  },
  {
   "z": 56,
@@ -2212,6 +2850,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 0.89,
   "phase": "solid",
@@ -2228,7 +2874,15 @@
   "etymologyEn": "Greek barys (heavy), after the mineral baryte (heavy spar).",
   "rscUrl": "https://periodic-table.rsc.org/element/56/barium",
   "wikiDe": "https://de.wikipedia.org/wiki/Barium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Barium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Barium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 57,
@@ -2254,6 +2908,14 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.1,
   "phase": "solid",
@@ -2270,7 +2932,15 @@
   "etymologyEn": "Greek lanthanein (to lie hidden), because it was hidden in a cerium mineral.",
   "rscUrl": "https://periodic-table.rsc.org/element/57/lanthanum",
   "wikiDe": "https://de.wikipedia.org/wiki/Lanthan",
-  "wikiEn": "https://en.wikipedia.org/wiki/Lanthanum"
+  "wikiEn": "https://en.wikipedia.org/wiki/Lanthanum",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 58,
@@ -2296,6 +2966,14 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.12,
   "phase": "solid",
@@ -2312,7 +2990,15 @@
   "etymologyEn": "After the dwarf planet Ceres, discovered in 1801, named after the Roman goddess of agriculture.",
   "rscUrl": "https://periodic-table.rsc.org/element/58/cerium",
   "wikiDe": "https://de.wikipedia.org/wiki/Cer",
-  "wikiEn": "https://en.wikipedia.org/wiki/Cerium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Cerium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 59,
@@ -2338,6 +3024,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   3,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.13,
   "phase": "solid",
@@ -2354,7 +3048,15 @@
   "etymologyEn": "Greek prasios didymos (“green twin”): it was separated from “didymium” and has green salts.",
   "rscUrl": "https://periodic-table.rsc.org/element/59/praseodymium",
   "wikiDe": "https://de.wikipedia.org/wiki/Praseodym",
-  "wikiEn": "https://en.wikipedia.org/wiki/Praseodymium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Praseodymium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 60,
@@ -2380,6 +3082,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   4,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.14,
   "phase": "solid",
@@ -2396,7 +3106,15 @@
   "etymologyEn": "Greek neos didymos (“new twin”): the second component of “didymium”.",
   "rscUrl": "https://periodic-table.rsc.org/element/60/neodymium",
   "wikiDe": "https://de.wikipedia.org/wiki/Neodym",
-  "wikiEn": "https://en.wikipedia.org/wiki/Neodymium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Neodymium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 61,
@@ -2422,6 +3140,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   5,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.13,
   "phase": "solid",
@@ -2438,7 +3164,15 @@
   "etymologyEn": "After Prometheus, who brought fire to humankind; an allusion to the energy of nuclear fission.",
   "rscUrl": "https://periodic-table.rsc.org/element/61/promethium",
   "wikiDe": "https://de.wikipedia.org/wiki/Promethium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Promethium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Promethium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 62,
@@ -2464,6 +3198,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   6,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.17,
   "phase": "solid",
@@ -2480,7 +3222,15 @@
   "etymologyEn": "After the mineral samarskite, named after the Russian mining official Vasili Samarsky-Bykhovets; the first element linked to a person.",
   "rscUrl": "https://periodic-table.rsc.org/element/62/samarium",
   "wikiDe": "https://de.wikipedia.org/wiki/Samarium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Samarium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Samarium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 63,
@@ -2506,6 +3256,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   7,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.2,
   "phase": "solid",
@@ -2522,7 +3280,15 @@
   "etymologyEn": "After the continent of Europe.",
   "rscUrl": "https://periodic-table.rsc.org/element/63/europium",
   "wikiDe": "https://de.wikipedia.org/wiki/Europium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Europium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Europium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 64,
@@ -2548,6 +3314,14 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   7,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.2,
   "phase": "solid",
@@ -2564,7 +3338,15 @@
   "etymologyEn": "After the Finnish chemist Johan Gadolin, via the mineral gadolinite.",
   "rscUrl": "https://periodic-table.rsc.org/element/64/gadolinium",
   "wikiDe": "https://de.wikipedia.org/wiki/Gadolinium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Gadolinium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Gadolinium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 65,
@@ -2590,6 +3372,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   9,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.1,
   "phase": "solid",
@@ -2606,7 +3396,15 @@
   "etymologyEn": "After the Swedish village of Ytterby.",
   "rscUrl": "https://periodic-table.rsc.org/element/65/terbium",
   "wikiDe": "https://de.wikipedia.org/wiki/Terbium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Terbium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Terbium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 66,
@@ -2632,6 +3430,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   10,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.22,
   "phase": "solid",
@@ -2648,7 +3454,15 @@
   "etymologyEn": "Greek dysprositos (hard to get at), because it was difficult to separate from other rare earths.",
   "rscUrl": "https://periodic-table.rsc.org/element/66/dysprosium",
   "wikiDe": "https://de.wikipedia.org/wiki/Dysprosium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Dysprosium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Dysprosium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 67,
@@ -2674,6 +3488,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   11,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.23,
   "phase": "solid",
@@ -2690,7 +3512,15 @@
   "etymologyEn": "Latin Holmia (Stockholm), home city of its discoverer Per Teodor Cleve.",
   "rscUrl": "https://periodic-table.rsc.org/element/67/holmium",
   "wikiDe": "https://de.wikipedia.org/wiki/Holmium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Holmium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Holmium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 68,
@@ -2716,6 +3546,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   12,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.24,
   "phase": "solid",
@@ -2732,7 +3570,15 @@
   "etymologyEn": "After the Swedish village of Ytterby.",
   "rscUrl": "https://periodic-table.rsc.org/element/68/erbium",
   "wikiDe": "https://de.wikipedia.org/wiki/Erbium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Erbium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Erbium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 69,
@@ -2758,6 +3604,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   13,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.25,
   "phase": "solid",
@@ -2774,7 +3628,15 @@
   "etymologyEn": "After Thule, the ancient name for a legendary land in the far north.",
   "rscUrl": "https://periodic-table.rsc.org/element/69/thulium",
   "wikiDe": "https://de.wikipedia.org/wiki/Thulium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Thulium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Thulium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 70,
@@ -2800,6 +3662,14 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   14,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.1,
   "phase": "solid",
@@ -2816,7 +3686,15 @@
   "etymologyEn": "After the Swedish village of Ytterby.",
   "rscUrl": "https://periodic-table.rsc.org/element/70/ytterbium",
   "wikiDe": "https://de.wikipedia.org/wiki/Ytterbium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Ytterbium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Ytterbium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 71,
@@ -2842,6 +3720,14 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.27,
   "phase": "solid",
@@ -2858,7 +3744,15 @@
   "etymologyEn": "Latin Lutetia, the Roman name of Paris, home city of its discoverer Georges Urbain.",
   "rscUrl": "https://periodic-table.rsc.org/element/71/lutetium",
   "wikiDe": "https://de.wikipedia.org/wiki/Lutetium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Lutetium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Lutetium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 72,
@@ -2884,6 +3778,14 @@
    10,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.3,
   "phase": "solid",
@@ -2900,7 +3802,15 @@
   "etymologyEn": "Latin Hafnia (Copenhagen), where it was discovered in 1923.",
   "rscUrl": "https://periodic-table.rsc.org/element/72/hafnium",
   "wikiDe": "https://de.wikipedia.org/wiki/Hafnium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Hafnium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Hafnium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ]
  },
  {
   "z": 73,
@@ -2926,6 +3836,14 @@
    11,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.5,
   "phase": "solid",
@@ -2942,7 +3860,15 @@
   "etymologyEn": "After Tantalus of Greek legend, who stood in water but could not drink; tantalum hardly reacts even in acid.",
   "rscUrl": "https://periodic-table.rsc.org/element/73/tantalum",
   "wikiDe": "https://de.wikipedia.org/wiki/Tantal",
-  "wikiEn": "https://en.wikipedia.org/wiki/Tantalum"
+  "wikiEn": "https://en.wikipedia.org/wiki/Tantalum",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   2
+  ]
  },
  {
   "z": 74,
@@ -2968,6 +3894,14 @@
    12,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   4,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 2.36,
   "phase": "solid",
@@ -2984,7 +3918,15 @@
   "etymologyEn": "Swedish tung sten (heavy stone). The symbol W comes from the German name Wolfram, after the mineral wolframite.",
   "rscUrl": "https://periodic-table.rsc.org/element/74/tungsten",
   "wikiDe": "https://de.wikipedia.org/wiki/Wolfram",
-  "wikiEn": "https://en.wikipedia.org/wiki/Tungsten"
+  "wikiEn": "https://en.wikipedia.org/wiki/Tungsten",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   4,
+   2
+  ]
  },
  {
   "z": 75,
@@ -3010,6 +3952,14 @@
    13,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   5,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.9,
   "phase": "solid",
@@ -3026,7 +3976,15 @@
   "etymologyEn": "Latin Rhenus (the river Rhine); discovered in Germany in 1925 by Walter Noddack, Ida Tacke and Otto Berg.",
   "rscUrl": "https://periodic-table.rsc.org/element/75/rhenium",
   "wikiDe": "https://de.wikipedia.org/wiki/Rhenium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Rhenium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Rhenium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   5,
+   2
+  ]
  },
  {
   "z": 76,
@@ -3052,6 +4010,14 @@
    14,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   6,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "solid",
@@ -3068,7 +4034,15 @@
   "etymologyEn": "Greek osme (smell), because of the pungent smell of osmium tetroxide.",
   "rscUrl": "https://periodic-table.rsc.org/element/76/osmium",
   "wikiDe": "https://de.wikipedia.org/wiki/Osmium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Osmium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Osmium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   6,
+   2
+  ]
  },
  {
   "z": 77,
@@ -3094,6 +4068,14 @@
    15,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   7,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "solid",
@@ -3110,7 +4092,15 @@
   "etymologyEn": "After Iris, the Greek goddess of the rainbow, because of its multicoloured salts.",
   "rscUrl": "https://periodic-table.rsc.org/element/77/iridium",
   "wikiDe": "https://de.wikipedia.org/wiki/Iridium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Iridium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Iridium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   7,
+   2
+  ]
  },
  {
   "z": 78,
@@ -3136,6 +4126,14 @@
    17,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   9,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.28,
   "phase": "solid",
@@ -3152,7 +4150,15 @@
   "etymologyEn": "Spanish platina (“little silver”), because it turned up as an unwanted impurity in South American silver mining.",
   "rscUrl": "https://periodic-table.rsc.org/element/78/platinum",
   "wikiDe": "https://de.wikipedia.org/wiki/Platin",
-  "wikiEn": "https://en.wikipedia.org/wiki/Platinum"
+  "wikiEn": "https://en.wikipedia.org/wiki/Platinum",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   9,
+   1
+  ]
  },
  {
   "z": 79,
@@ -3178,6 +4184,14 @@
    18,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   10,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 2.54,
   "phase": "solid",
@@ -3194,7 +4208,15 @@
   "etymologyEn": "Germanic, from an Indo-European root meaning “yellow, bright”. The symbol Au is from Latin aurum.",
   "rscUrl": "https://periodic-table.rsc.org/element/79/gold",
   "wikiDe": "https://de.wikipedia.org/wiki/Gold",
-  "wikiEn": "https://en.wikipedia.org/wiki/Gold"
+  "wikiEn": "https://en.wikipedia.org/wiki/Gold",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   10,
+   1
+  ]
  },
  {
   "z": 80,
@@ -3220,6 +4242,14 @@
    18,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   10,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 2,
   "phase": "liquid",
@@ -3236,7 +4266,15 @@
   "etymologyEn": "After the god and planet Mercury. The symbol Hg is from Greek hydrargyros (liquid silver).",
   "rscUrl": "https://periodic-table.rsc.org/element/80/mercury",
   "wikiDe": "https://de.wikipedia.org/wiki/Quecksilber",
-  "wikiEn": "https://en.wikipedia.org/wiki/Mercury_(element)"
+  "wikiEn": "https://en.wikipedia.org/wiki/Mercury_(element)",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 81,
@@ -3262,6 +4300,14 @@
    18,
    3
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": 1.62,
   "phase": "solid",
@@ -3278,7 +4324,15 @@
   "etymologyEn": "Greek thallos (green shoot), after its bright green spectral line.",
   "rscUrl": "https://periodic-table.rsc.org/element/81/thallium",
   "wikiDe": "https://de.wikipedia.org/wiki/Thallium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Thallium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Thallium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 82,
@@ -3304,6 +4358,14 @@
    18,
    4
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
   "configPredicted": false,
   "electronegativity": 1.87,
   "phase": "solid",
@@ -3320,7 +4382,15 @@
   "etymologyEn": "Germanic name of uncertain origin. The symbol Pb is from Latin plumbum.",
   "rscUrl": "https://periodic-table.rsc.org/element/82/lead",
   "wikiDe": "https://de.wikipedia.org/wiki/Blei",
-  "wikiEn": "https://en.wikipedia.org/wiki/Lead"
+  "wikiEn": "https://en.wikipedia.org/wiki/Lead",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ]
  },
  {
   "z": 83,
@@ -3346,6 +4416,14 @@
    18,
    5
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
   "configPredicted": false,
   "electronegativity": 2.02,
   "phase": "solid",
@@ -3362,7 +4440,15 @@
   "etymologyEn": "From German Wismut, an old miners’ word of uncertain origin (perhaps “white mass”), Latinised as bisemutum.",
   "rscUrl": "https://periodic-table.rsc.org/element/83/bismuth",
   "wikiDe": "https://de.wikipedia.org/wiki/Bismut",
-  "wikiEn": "https://en.wikipedia.org/wiki/Bismuth"
+  "wikiEn": "https://en.wikipedia.org/wiki/Bismuth",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ]
  },
  {
   "z": 84,
@@ -3388,6 +4474,14 @@
    18,
    6
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
   "configPredicted": false,
   "electronegativity": 2,
   "phase": "solid",
@@ -3404,7 +4498,15 @@
   "etymologyEn": "After Poland, homeland of Marie Curie, who discovered it with Pierre Curie in 1898.",
   "rscUrl": "https://periodic-table.rsc.org/element/84/polonium",
   "wikiDe": "https://de.wikipedia.org/wiki/Polonium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Polonium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Polonium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ]
  },
  {
   "z": 85,
@@ -3430,6 +4532,14 @@
    18,
    7
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "solid",
@@ -3446,7 +4556,15 @@
   "etymologyEn": "Greek astatos (unstable), because all its isotopes decay quickly.",
   "rscUrl": "https://periodic-table.rsc.org/element/85/astatine",
   "wikiDe": "https://de.wikipedia.org/wiki/Astat",
-  "wikiEn": "https://en.wikipedia.org/wiki/Astatine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Astatine",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ]
  },
  {
   "z": 86,
@@ -3472,6 +4590,14 @@
    18,
    8
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   8
+  ],
   "configPredicted": false,
   "electronegativity": 2.2,
   "phase": "gas",
@@ -3488,7 +4614,15 @@
   "etymologyEn": "From “radium emanation”, because the gas is produced by the decay of radium.",
   "rscUrl": "https://periodic-table.rsc.org/element/86/radon",
   "wikiDe": "https://de.wikipedia.org/wiki/Radon",
-  "wikiEn": "https://en.wikipedia.org/wiki/Radon"
+  "wikiEn": "https://en.wikipedia.org/wiki/Radon",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   8
+  ]
  },
  {
   "z": 87,
@@ -3515,6 +4649,15 @@
    8,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
   "configPredicted": false,
   "electronegativity": 0.79,
   "phase": "solid",
@@ -3531,7 +4674,16 @@
   "etymologyEn": "After France, where Marguerite Perey discovered it in 1939 at the Curie Institute.",
   "rscUrl": "https://periodic-table.rsc.org/element/87/francium",
   "wikiDe": "https://de.wikipedia.org/wiki/Francium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Francium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Francium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
  },
  {
   "z": 88,
@@ -3558,6 +4710,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 0.9,
   "phase": "solid",
@@ -3574,7 +4735,16 @@
   "etymologyEn": "Latin radius (ray), because of its strong radioactivity.",
   "rscUrl": "https://periodic-table.rsc.org/element/88/radium",
   "wikiDe": "https://de.wikipedia.org/wiki/Radium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Radium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Radium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 89,
@@ -3601,6 +4771,15 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.1,
   "phase": "solid",
@@ -3617,7 +4796,16 @@
   "etymologyEn": "Greek aktis (ray), because of its radioactivity.",
   "rscUrl": "https://periodic-table.rsc.org/element/89/actinium",
   "wikiDe": "https://de.wikipedia.org/wiki/Actinium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Actinium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Actinium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 90,
@@ -3644,6 +4832,15 @@
    10,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.3,
   "phase": "solid",
@@ -3660,7 +4857,16 @@
   "etymologyEn": "After Thor, the Norse god of thunder.",
   "rscUrl": "https://periodic-table.rsc.org/element/90/thorium",
   "wikiDe": "https://de.wikipedia.org/wiki/Thorium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Thorium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Thorium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ]
  },
  {
   "z": 91,
@@ -3687,6 +4893,15 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.5,
   "phase": "solid",
@@ -3703,7 +4918,16 @@
   "etymologyEn": "Greek protos (first) + actinium: it decays to actinium, i.e. it is actinium’s “parent”.",
   "rscUrl": "https://periodic-table.rsc.org/element/91/protactinium",
   "wikiDe": "https://de.wikipedia.org/wiki/Protactinium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Protactinium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Protactinium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   2
+  ]
  },
  {
   "z": 92,
@@ -3730,6 +4954,15 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.38,
   "phase": "solid",
@@ -3746,7 +4979,16 @@
   "etymologyEn": "After the planet Uranus, discovered in 1781 and named after the Greek god of the sky.",
   "rscUrl": "https://periodic-table.rsc.org/element/92/uranium",
   "wikiDe": "https://de.wikipedia.org/wiki/Uran",
-  "wikiEn": "https://en.wikipedia.org/wiki/Uranium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Uranium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   1,
+   2
+  ]
  },
  {
   "z": 93,
@@ -3773,6 +5015,15 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   4,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.36,
   "phase": "solid",
@@ -3789,7 +5040,16 @@
   "etymologyEn": "After the planet Neptune, which follows Uranus, just as neptunium follows uranium.",
   "rscUrl": "https://periodic-table.rsc.org/element/93/neptunium",
   "wikiDe": "https://de.wikipedia.org/wiki/Neptunium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Neptunium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Neptunium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   2
+  ]
  },
  {
   "z": 94,
@@ -3816,6 +5076,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.28,
   "phase": "solid",
@@ -3832,7 +5101,16 @@
   "etymologyEn": "After Pluto, then the planet after Neptune, just as plutonium follows neptunium.",
   "rscUrl": "https://periodic-table.rsc.org/element/94/plutonium",
   "wikiDe": "https://de.wikipedia.org/wiki/Plutonium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Plutonium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Plutonium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   2
+  ]
  },
  {
   "z": 95,
@@ -3859,6 +5137,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   7,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.13,
   "phase": "solid",
@@ -3875,7 +5162,16 @@
   "etymologyEn": "After the Americas, where it was discovered, by analogy with europium, which sits above it in the table.",
   "rscUrl": "https://periodic-table.rsc.org/element/95/americium",
   "wikiDe": "https://de.wikipedia.org/wiki/Americium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Americium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Americium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 96,
@@ -3902,6 +5198,15 @@
    9,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   7,
+   1,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.28,
   "phase": "solid",
@@ -3918,7 +5223,16 @@
   "etymologyEn": "After Marie and Pierre Curie, by analogy with gadolinium (after Gadolin) above it.",
   "rscUrl": "https://periodic-table.rsc.org/element/96/curium",
   "wikiDe": "https://de.wikipedia.org/wiki/Curium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Curium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Curium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ]
  },
  {
   "z": 97,
@@ -3945,6 +5259,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   9,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.3,
   "phase": "solid",
@@ -3961,7 +5284,16 @@
   "etymologyEn": "After the city of Berkeley (California), home of the university where it was discovered; by analogy with terbium (after Ytterby).",
   "rscUrl": "https://periodic-table.rsc.org/element/97/berkelium",
   "wikiDe": "https://de.wikipedia.org/wiki/Berkelium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Berkelium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Berkelium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 98,
@@ -3988,6 +5320,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   10,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.3,
   "phase": "solid",
@@ -4004,7 +5345,16 @@
   "etymologyEn": "After the US state of California and the University of California.",
   "rscUrl": "https://periodic-table.rsc.org/element/98/californium",
   "wikiDe": "https://de.wikipedia.org/wiki/Californium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Californium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Californium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 99,
@@ -4031,6 +5381,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   11,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": 1.3,
   "phase": "solid",
@@ -4047,7 +5406,16 @@
   "etymologyEn": "After Albert Einstein. It was found in 1952 in the debris of the first hydrogen bomb test.",
   "rscUrl": "https://periodic-table.rsc.org/element/99/einsteinium",
   "wikiDe": "https://de.wikipedia.org/wiki/Einsteinium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Einsteinium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Einsteinium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 100,
@@ -4074,6 +5442,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   12,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "unknown",
@@ -4090,7 +5467,16 @@
   "etymologyEn": "After Enrico Fermi, who started the first nuclear reactor in 1942. Like einsteinium, found in the debris of the first hydrogen bomb.",
   "rscUrl": "https://periodic-table.rsc.org/element/100/fermium",
   "wikiDe": "https://de.wikipedia.org/wiki/Fermium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Fermium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Fermium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 101,
@@ -4117,6 +5503,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   13,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "unknown",
@@ -4133,7 +5528,16 @@
   "etymologyEn": "After Dmitri Mendeleev, creator of the periodic table.",
   "rscUrl": "https://periodic-table.rsc.org/element/101/mendelevium",
   "wikiDe": "https://de.wikipedia.org/wiki/Mendelevium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Mendelevium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Mendelevium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   2
+  ]
  },
  {
   "z": 102,
@@ -4160,6 +5564,15 @@
    8,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   14,
+   0,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "unknown",
@@ -4176,7 +5589,16 @@
   "etymologyEn": "After Alfred Nobel, inventor of dynamite and founder of the Nobel Prizes.",
   "rscUrl": "https://periodic-table.rsc.org/element/102/nobelium",
   "wikiDe": "https://de.wikipedia.org/wiki/Nobelium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Nobelium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Nobelium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 103,
@@ -4203,6 +5625,15 @@
    8,
    3
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "unknown",
@@ -4219,7 +5650,16 @@
   "etymologyEn": "After Ernest Lawrence, inventor of the cyclotron.",
   "rscUrl": "https://periodic-table.rsc.org/element/103/lawrencium",
   "wikiDe": "https://de.wikipedia.org/wiki/Lawrencium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Lawrencium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Lawrencium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 104,
@@ -4246,6 +5686,15 @@
    10,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
   "configPredicted": false,
   "electronegativity": null,
   "phase": "unknown",
@@ -4262,7 +5711,16 @@
   "etymologyEn": "After Ernest Rutherford, who discovered the atomic nucleus. Long disputed (Soviet proposal: kurchatovium); settled in 1997.",
   "rscUrl": "https://periodic-table.rsc.org/element/104/rutherfordium",
   "wikiDe": "https://de.wikipedia.org/wiki/Rutherfordium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Rutherfordium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Rutherfordium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ]
  },
  {
   "z": 105,
@@ -4289,6 +5747,15 @@
    11,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4305,7 +5772,16 @@
   "etymologyEn": "After Dubna (Russia), home of the Joint Institute for Nuclear Research.",
   "rscUrl": "https://periodic-table.rsc.org/element/105/dubnium",
   "wikiDe": "https://de.wikipedia.org/wiki/Dubnium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Dubnium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Dubnium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   2
+  ]
  },
  {
   "z": 106,
@@ -4332,6 +5808,15 @@
    12,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4348,7 +5833,16 @@
   "etymologyEn": "After Glenn T. Seaborg, co-discoverer of ten elements; the first element named after a person still alive at the time.",
   "rscUrl": "https://periodic-table.rsc.org/element/106/seaborgium",
   "wikiDe": "https://de.wikipedia.org/wiki/Seaborgium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Seaborgium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Seaborgium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   2
+  ]
  },
  {
   "z": 107,
@@ -4375,6 +5869,15 @@
    13,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4391,7 +5894,16 @@
   "etymologyEn": "After Niels Bohr, who devised the Bohr model of the atom.",
   "rscUrl": "https://periodic-table.rsc.org/element/107/bohrium",
   "wikiDe": "https://de.wikipedia.org/wiki/Bohrium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Bohrium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Bohrium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   2
+  ]
  },
  {
   "z": 108,
@@ -4418,6 +5930,15 @@
    14,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4434,7 +5955,16 @@
   "etymologyEn": "Latin Hassia (Hesse), the German state where it was produced at GSI in Darmstadt.",
   "rscUrl": "https://periodic-table.rsc.org/element/108/hassium",
   "wikiDe": "https://de.wikipedia.org/wiki/Hassium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Hassium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Hassium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   2
+  ]
  },
  {
   "z": 109,
@@ -4461,6 +5991,15 @@
    15,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4477,7 +6016,16 @@
   "etymologyEn": "After Lise Meitner, who gave the physical explanation of nuclear fission.",
   "rscUrl": "https://periodic-table.rsc.org/element/109/meitnerium",
   "wikiDe": "https://de.wikipedia.org/wiki/Meitnerium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Meitnerium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Meitnerium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   7,
+   2
+  ]
  },
  {
   "z": 110,
@@ -4504,6 +6052,15 @@
    17,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   9,
+   1
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4520,7 +6077,16 @@
   "etymologyEn": "After Darmstadt, home of GSI, where it was discovered.",
   "rscUrl": "https://periodic-table.rsc.org/element/110/darmstadtium",
   "wikiDe": "https://de.wikipedia.org/wiki/Darmstadtium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Darmstadtium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Darmstadtium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   9,
+   1
+  ]
  },
  {
   "z": 111,
@@ -4547,6 +6113,15 @@
    18,
    1
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   1
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4563,7 +6138,16 @@
   "etymologyEn": "After Wilhelm Conrad Röntgen, discoverer of X-rays.",
   "rscUrl": "https://periodic-table.rsc.org/element/111/roentgenium",
   "wikiDe": "https://de.wikipedia.org/wiki/Roentgenium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Roentgenium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Roentgenium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   1
+  ]
  },
  {
   "z": 112,
@@ -4590,6 +6174,15 @@
    18,
    2
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   2
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4606,7 +6199,16 @@
   "etymologyEn": "After Nicolaus Copernicus, founder of the heliocentric model.",
   "rscUrl": "https://periodic-table.rsc.org/element/112/copernicium",
   "wikiDe": "https://de.wikipedia.org/wiki/Copernicium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Copernicium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Copernicium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
  },
  {
   "z": 113,
@@ -4633,6 +6235,15 @@
    18,
    3
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4649,7 +6260,16 @@
   "etymologyEn": "After Nihon (Japan), where it was produced at the RIKEN institute; the first element discovered in Asia.",
   "rscUrl": "https://periodic-table.rsc.org/element/113/nihonium",
   "wikiDe": "https://de.wikipedia.org/wiki/Nihonium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Nihonium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Nihonium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3
+  ]
  },
  {
   "z": 114,
@@ -4676,6 +6296,15 @@
    18,
    4
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4692,7 +6321,16 @@
   "etymologyEn": "After Georgy Flyorov, founder of the Dubna laboratory where it was discovered.",
   "rscUrl": "https://periodic-table.rsc.org/element/114/flerovium",
   "wikiDe": "https://de.wikipedia.org/wiki/Flerovium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Flerovium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Flerovium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4
+  ]
  },
  {
   "z": 115,
@@ -4719,6 +6357,15 @@
    18,
    5
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4735,7 +6382,16 @@
   "etymologyEn": "After the Moscow region (Moscow Oblast), where Dubna lies.",
   "rscUrl": "https://periodic-table.rsc.org/element/115/moscovium",
   "wikiDe": "https://de.wikipedia.org/wiki/Moscovium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Moscovium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Moscovium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ]
  },
  {
   "z": 116,
@@ -4762,6 +6418,15 @@
    18,
    6
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4778,7 +6443,16 @@
   "etymologyEn": "After Lawrence Livermore National Laboratory (California), which took part in its discovery.",
   "rscUrl": "https://periodic-table.rsc.org/element/116/livermorium",
   "wikiDe": "https://de.wikipedia.org/wiki/Livermorium",
-  "wikiEn": "https://en.wikipedia.org/wiki/Livermorium"
+  "wikiEn": "https://en.wikipedia.org/wiki/Livermorium",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6
+  ]
  },
  {
   "z": 117,
@@ -4805,6 +6479,15 @@
    18,
    7
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4821,7 +6504,16 @@
   "etymologyEn": "After the US state of Tennessee, home of Oak Ridge National Laboratory, which supplied the target material.",
   "rscUrl": "https://periodic-table.rsc.org/element/117/tennessine",
   "wikiDe": "https://de.wikipedia.org/wiki/Tenness",
-  "wikiEn": "https://en.wikipedia.org/wiki/Tennessine"
+  "wikiEn": "https://en.wikipedia.org/wiki/Tennessine",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7
+  ]
  },
  {
   "z": 118,
@@ -4848,6 +6540,15 @@
    18,
    8
   ],
+  "valence": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   8
+  ],
   "configPredicted": true,
   "electronegativity": null,
   "phase": "unknown",
@@ -4864,6 +6565,15 @@
   "etymologyEn": "After Yuri Oganessian, a pioneer of superheavy element synthesis; after Seaborg, the second living person with an element named after him.",
   "rscUrl": "https://periodic-table.rsc.org/element/118/oganesson",
   "wikiDe": "https://de.wikipedia.org/wiki/Oganesson",
-  "wikiEn": "https://en.wikipedia.org/wiki/Oganesson"
+  "wikiEn": "https://en.wikipedia.org/wiki/Oganesson",
+  "valenceChem": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   8
+  ]
  }
 ]
