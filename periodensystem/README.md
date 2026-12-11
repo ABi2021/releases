@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" align="right" alt="App-Icon">
+
 # Periodensystem
 
 Android-App mit dem Periodensystem der Elemente in Standarddarstellung, für Studium und
