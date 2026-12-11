@@ -15,4 +15,4 @@ Erste Version.
 - Quellen und Lizenzen unter ⓘ
 
 Datei: `periodensystem-1.0.0.apk`
-SHA-256: `6fa0b099b013da47932cd5c312c05e747d80df227154bc3fd71edbddcff7e02c`
+SHA-256: `d4156eec15f098ae4d7bb6ce1b6e33ba0d88acb4871d61e37305ab3623f1cc56`
