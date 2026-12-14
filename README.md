@@ -11,3 +11,5 @@ Fertige Apps zum Herunterladen. Die Dateien stehen jeweils unter
 
 MatheTastatur und Mathe-Handschrift ergänzen sich: Beide lassen sich einzeln installieren;
 sind beide installiert, wechselt eine Taste direkt zwischen ihnen.
+
+[![Unterstützen via SumUp](https://shields.io)]([https://sumup.com](https://pay.sumup.com/r/s/QJLCZ71X))
