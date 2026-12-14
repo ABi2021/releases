@@ -14,4 +14,4 @@ Erste öffentliche Version.
 - Info-Seite mit Version, Kontakt, Lizenz und Datenschutz
 
 Datei: `mathetastatur-1.0.0.apk`
-SHA-256: `APK1_SHA256`
+SHA-256: `997efa5a0ab38836a9b62a3a43c7b324b7de4026f939ee15919c01b3ec252194`

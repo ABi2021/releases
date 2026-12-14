@@ -15,4 +15,4 @@ Erste öffentliche Version.
 - Info-Seite mit Version, Kontakt, Lizenz, Drittanbieter-Hinweisen und Datenschutz
 
 Datei: `mathe-handschrift-1.0.0.apk`
-SHA-256: `APK2_SHA256`
+SHA-256: `f860fddbbf4c33d768027a857a12c17186ef75265eda89267d8e8a9d8d1efdd9`
