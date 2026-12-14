@@ -6,7 +6,7 @@
 - Übersichtsseite: Die Wechseltaste unten links ist jetzt richtig beschrieben (App-Symbol der Mathe-Handschrift, sonst vorige Tastatur).
 
 Datei: `mathetastatur-1.1.0.apk`
-SHA-256: `cf82b42dff5626241c4ade7aaa53ebfcf87567b27ac2c6b209bcf7cc5ba472e9`
+SHA-256: `1f93532dda894f243475e20558cb27d498525debadd913b8d7c6f2976c14012a`
 
 ## 1.0.0
 

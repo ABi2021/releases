@@ -6,7 +6,7 @@
 - Übersichts- und Info-Seite im Stil der MatheTastatur: zentriertes Logo, gleiche Farben und Schrift, Bedienhilfe.
 
 Datei: `mathe-handschrift-1.1.0.apk`
-SHA-256: `006b603dcce70d78a4e7203cc5d24bffdab324e7815553bf605d5514cdb0e2fa`
+SHA-256: `3382750ec4a23c182dac4e2d984c63b4a875fdaa03cdae5c1f27b31dd904cd86`
 
 ## 1.0.0
 
