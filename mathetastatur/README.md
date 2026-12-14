@@ -4,13 +4,16 @@
 
 Android-Bildschirmtastatur für Mathe-Zeichen, griechische Buchstaben, Einheiten,
 hoch- und tiefgestellte Zeichen und LaTeX-Brüche. Gedacht für Tablet und Smartphone,
-zum Schreiben in Word, Overleaf, Notizen-Apps und überall, wo Text eingegeben wird.
+zum Schreiben in Word, Overleaf, Notizen-Apps und überall, wo Text eingegeben wird. Deutsch und Englisch.
+
+*English version: [README.en.md](README.en.md)*
 
 - Reiter „123“ (Ziffern und Buchstaben), „Mathe“, „Griech.“, „Einheiten“, „x² Hoch“, „x₂ Tief“ und „½ LaTeX“
 - Langes Drücken zeigt den Namen eines Zeichens und kopiert es
 - Einheiten: Präfix lang drücken fügt die Zehnerpotenz ein (µ → ·10⁻⁶)
 - LaTeX-Vorlagen mit Feld-Navigation: Zähler schreiben, ⇥ springt in den Nenner und hinter den Bruch
 - Mit angeschlossener Hardware-Tastatur: Hoch-/Tief-Modus für ganze Eingaben
+- Deutsch und Englisch, Standard ist die Gerätesprache, umschaltbar in der App
 - Kein Internetzugriff, keine Datenerhebung
 
 ## Zusammen mit der Mathe-Handschrift
@@ -37,7 +40,7 @@ Voraussetzung: Android 8.0 oder neuer.
 Jede APK hat eine SHA-256-Prüfsumme (`.sha256`-Datei im Release). Prüfen unter Windows:
 
 ```powershell
-Get-FileHash .\mathetastatur-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\mathetastatur-1.1.0.apk -Algorithm SHA256
 ```
 
 Signaturzertifikat (SHA-256):

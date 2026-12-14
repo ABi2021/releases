@@ -1,5 +1,13 @@
 # Versionen
 
+## 1.1.0
+
+- Englische Übersetzung: Tastatur, Zeichennamen, Hinweise, LaTeX-Vorlagen und Info-Seite. Standard ist die Sprache des Geräts; auf der Übersichtsseite lässt sie sich mit DE | EN umstellen. Im Englischen nutzen die Reiter x² und x₂ die QWERTY-Anordnung.
+- Übersichtsseite: Die Wechseltaste unten links ist jetzt richtig beschrieben (App-Symbol der Mathe-Handschrift, sonst vorige Tastatur).
+
+Datei: `mathetastatur-1.1.0.apk`
+SHA-256: `1f93532dda894f243475e20558cb27d498525debadd913b8d7c6f2976c14012a`
+
 ## 1.0.0
 
 Erste öffentliche Version.

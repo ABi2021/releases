@@ -4,7 +4,9 @@
 
 Android-Tastatur zum Schreiben von Formeln mit dem Stift (z. B. S Pen). Links ein
 Ziffernblock, rechts ein Schreibfeld. Die Handschrift wird auf dem Gerät erkannt und als
-LaTeX (`\frac{1}{2}`) oder als Text (`(a+b)/c`) ins Textfeld eingefügt.
+LaTeX (`\frac{1}{2}`) oder als Text (`(a+b)/c`) ins Textfeld eingefügt. Deutsch und Englisch.
+
+*English version: [README.en.md](README.en.md)*
 
 - Brüche mit einem waagerechten Strich (Zähler oben, Nenner unten), auch Doppelbrüche
   und schräg oder gewölbt gezogene Bruchstriche
@@ -13,6 +15,7 @@ LaTeX (`\frac{1}{2}`) oder als Text (`(a+b)/c`) ins Textfeld eingefügt.
 - Radierer-Taste am Stift löscht Striche
 - $-Taste für die Mathe-Umgebung in LaTeX
 - Geschriebenes bleibt beim Drehen des Geräts erhalten
+- Deutsch und Englisch, Standard ist die Gerätesprache, umschaltbar in der App
 
 ## Zusammen mit der MatheTastatur
 
@@ -38,7 +41,7 @@ Voraussetzung: Android 8.0 oder neuer, 64-Bit-ARM-Gerät (arm64-v8a). Am besten 
 Jede APK hat eine SHA-256-Prüfsumme (`.sha256`-Datei im Release). Prüfen unter Windows:
 
 ```powershell
-Get-FileHash .\mathe-handschrift-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\mathe-handschrift-1.1.0.apk -Algorithm SHA256
 ```
 
 Signaturzertifikat (SHA-256):
