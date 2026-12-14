@@ -12,4 +12,7 @@ Fertige Apps zum Herunterladen. Die Dateien stehen jeweils unter
 MatheTastatur und Mathe-Handschrift ergänzen sich: Beide lassen sich einzeln installieren;
 sind beide installiert, wechselt eine Taste direkt zwischen ihnen.
 
-[![Unterstützen via SumUp](<img width="1188" height="500" src="https://github.com/user-attachments/assets/c907b805-403f-421f-8091-c51b50766ff9" />)](https://pay.sumup.com/r/s/QJLCZ71X)
+### Buy me a coffee
+<a href="https://pay.sumup.com/r/s/QJLCZ71X">
+  <img width="149" height="62" alt="Buy me a coffee" src="https://github.com/user-attachments/assets/c907b805-403f-421f-8091-c51b50766ff9" />
+</a>
