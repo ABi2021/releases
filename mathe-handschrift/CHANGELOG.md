@@ -1,5 +1,13 @@
 # Versionen
 
+## 1.1.0
+
+- Englische Übersetzung: Tastatur, Hinweise, Übersichts- und Info-Seite. Standard ist die Sprache des Geräts; auf der Übersichtsseite lässt sie sich mit DE | EN umstellen.
+- Übersichts- und Info-Seite im Stil der MatheTastatur: zentriertes Logo, gleiche Farben und Schrift, Bedienhilfe.
+
+Datei: `mathe-handschrift-1.1.0.apk`
+SHA-256: `006b603dcce70d78a4e7203cc5d24bffdab324e7815553bf605d5514cdb0e2fa`
+
 ## 1.0.0
 
 Erste öffentliche Version.
