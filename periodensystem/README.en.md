@@ -41,7 +41,7 @@ Each APK comes with a SHA-256 checksum (`.sha256` file in the release). To check
 Windows:
 
 ```powershell
-Get-FileHash .\periodensystem-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\periodensystem-1.0.1.apk -Algorithm SHA256
 ```
 
 Signing certificate (SHA-256):
