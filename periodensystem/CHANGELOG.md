@@ -1,5 +1,15 @@
 # Versionen
 
+## 1.0.1
+
+- Neue Infoseite (ⓘ) im Stil der anderen Apps: Logo, Version, Copyright, Kontakt
+  (support@alexander-billner.de), Link zu Downloads und Updates, Datenschutz, Drittanbieter
+  und Lizenz (MIT für das Programm; die Elementdaten bleiben unter CC BY-SA 3.0)
+- Update über Version 1.0.0 ohne Deinstallation möglich
+
+Datei: `periodensystem-1.0.1.apk`
+SHA-256: `33b1d88235259d4d7527997efe211bec0a6536a041532449e27a59377347d231`
+
 ## 1.0.0
 
 Erste Version.

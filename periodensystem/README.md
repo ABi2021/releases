@@ -35,7 +35,7 @@ Voraussetzung: Android 10 oder neuer. Der Sprachumschalter in der App braucht An
 Jede APK hat eine SHA-256-Prüfsumme (`.sha256`-Datei im Release). Prüfen unter Windows:
 
 ```powershell
-Get-FileHash .\periodensystem-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\periodensystem-1.0.1.apk -Algorithm SHA256
 ```
 
 Signaturzertifikat (SHA-256):
